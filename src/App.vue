@@ -1,0 +1,1 @@
+<template><h1>Vesmírny atlas</h1></template>
