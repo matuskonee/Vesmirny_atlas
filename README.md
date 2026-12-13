@@ -5,9 +5,4 @@ Dáta sú v lokálnom JSON (`src/data`), obľúbené, hodnotenia a výber na por
 
 ## Spustenie
 ```
-npm install
-npm run dev
-```
-## Nasadenie
-Push na `main` spustí GitHub Action, ktorá web nasadí na GitHub Pages
-(Settings → Pages → Source: **GitHub Actions**).
+https://matuskonee.github.io/Vesmirny_atlas/#/
