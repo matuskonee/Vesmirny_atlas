@@ -1,0 +1,11 @@
+[
+ {"id":1,"name":"Apollo 11","agency":"NASA","year":1969,"target":"Mesiac","status":"ukončená"},
+ {"id":2,"name":"Voyager 1","agency":"NASA","year":1977,"target":"Medzihviezdny priestor","status":"aktívna"},
+ {"id":3,"name":"Hubbleov teleskop","agency":"NASA/ESA","year":1990,"target":"Obežná dráha Zeme","status":"aktívna"},
+ {"id":4,"name":"Cassini–Huygens","agency":"NASA/ESA","year":1997,"target":"Saturn","status":"ukončená"},
+ {"id":5,"name":"New Horizons","agency":"NASA","year":2006,"target":"Pluto","status":"aktívna"},
+ {"id":6,"name":"Curiosity","agency":"NASA","year":2011,"target":"Mars","status":"aktívna"},
+ {"id":7,"name":"Juno","agency":"NASA","year":2011,"target":"Jupiter","status":"aktívna"},
+ {"id":8,"name":"James Webb","agency":"NASA/ESA/CSA","year":2021,"target":"Lagrangeov bod L2","status":"aktívna"},
+ {"id":9,"name":"Europa Clipper","agency":"NASA","year":2024,"target":"Európa","status":"plánovaná"}
+]
